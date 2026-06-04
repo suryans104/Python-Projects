@@ -1,7 +1,7 @@
 # Rent Calculator
 # Rent of the room
 # Food charge
-# Electricity charge 
+# lectricity charge 
 # Unit charge
 # Persons lving in room 
 
